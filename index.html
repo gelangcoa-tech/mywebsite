@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DreamHomes Real Estate</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#1e3d59;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#f5c518;
+}
+
+/* HERO + VIDEO SIDE BY SIDE */
+.hero-video{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 50px;
+    background:#eef2f3;
+    gap:40px;
+}
+
+/* HERO SIDE */
+.hero{
+    flex:1;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    background:#1e3d59;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.hero button:hover{
+    background:#16324f;
+}
+
+/* VIDEO SIDE */
+.video-container{
+    flex:1.5;
+}
+
+.video-container video{
+    width:100%;
+    height:450px; /* Bigger video */
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero-video{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .video-container video{
+        height:auto;
+    }
+}
+
+
+/* PROPERTIES */
+.properties{
+    padding:60px 50px;
+    background:#eef2f3;
+    text-align:center;
+}
+
+.property-grid{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.property-card{
+    background:white;
+    width:280px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.property-card:hover{
+    transform:translateY(-5px);
+}
+
+.property-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.property-card h3{
+    margin:15px 0 5px;
+}
+
+.property-card p{
+    padding:0 15px 15px;
+}
+
+/* ABOUT */
+.about{
+    padding:60px 50px;
+    text-align:center;
+    background:white;
+}
+
+.about p{
+    max-width:700px;
+    margin:20px auto;
+    line-height:1.6;
+}
+
+/* CONTACT */
+.contact{
+    padding:60px 50px;
+    text-align:center;
+    background:#1e3d59;
+    color:white;
+}
+
+.contact input, .contact textarea{
+    width:300px;
+    padding:10px;
+    margin:10px;
+    border:none;
+    border-radius:5px;
+}
+
+.contact button{
+    padding:10px 25px;
+    background:#f5c518;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.contact button:hover{
+    background:#ffd84d;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#16324f;
+    color:white;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    video{
+        width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🏡 DreamHomes</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero-video">
+    <div class="video-container">
+       <video autoplay muted playsinline controls>
+            <source src="C:/videoplayback.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    
+    <div class="hero">
+        <h1>Find Your Perfect Dream Home</h1>
+        <p> Welcome to <strong>PrimeNest Realty</strong>.  
+        We help families and investors find beautiful, secure, and 
+        affordable homes in the best locations.  
+        Your dream house starts here.</p>
+        <button>Explore Properties</button>
+    </div>
+
+    
+
+</section>
+
+
+<section id="properties" class="properties">
+    <h2>Featured Properties</h2>
+    <div class="property-grid">
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="Luxury Villa">
+            <h3>Luxury Villa</h3>
+            <p>$850,000 | 4 Bed | 3 Bath</p>
+        </div>
+
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4" alt="Modern Apartment">
+            <h3>Modern Apartment</h3>
+            <p>$450,000 | 3 Bed | 2 Bath</p>
+        </div>
+
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914" alt="Family House">
+            <h3>Family House</h3>
+            <p>$620,000 | 4 Bed | 2 Bath</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About DreamHomes</h2>
+    <p>
+        DreamHomes Real Estate is dedicated to helping families and investors 
+        find premium properties at competitive prices. With years of experience 
+        in the housing market, we provide trusted guidance, professional service, 
+        and exceptional results.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="email" placeholder="Your Email"><br>
+        <textarea rows="4" placeholder="Your Message"></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 DreamHomes Real Estate | All Rights Reserved
+</footer>
+
+</body>
+</html>
